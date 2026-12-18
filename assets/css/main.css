@@ -459,7 +459,7 @@ h6 {
 }
 
 .footer p {
-  font-size: 15;
+  font-size: 15px;
   font-style: italic;
   padding: 0;
   margin: 0 0 30px 0;
@@ -574,7 +574,7 @@ h6 {
 --------------------------------------------------------------*/
 @media screen and (max-width: 768px) {
   [data-aos-delay] {
-    transition-delay: 0 !important;
+    transition-delay: 0s !important;
   }
 }
 
@@ -1546,4 +1546,55 @@ section,
 
 .starter-section ul li {
   margin-bottom: 8px;
+}
+
+.trace-block h5 {
+  margin-top: 25px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.trace-figure {
+  margin: 20px 0;
+}
+
+.trace-figure img {
+  border-radius: 4px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 80%);
+  transition: 0.3s;
+}
+
+.trace-figure img:hover {
+  border-color: var(--accent-color);
+}
+
+.trace-figure figcaption {
+  margin-top: 8px;
+}
+
+.ac-list {
+  list-style: none;
+  padding: 0;
+}
+
+.ac-list li {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.ac-list i {
+  color: var(--accent-color);
+  margin-right: 8px;
+  line-height: 1.6;
+}
+
+.ac-proof {
+  font-size: 14px;
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+}
+
+.contact .form-notice {
+  font-size: 13px;
+  color: color-mix(in srgb, var(--default-color), transparent 40%);
 }

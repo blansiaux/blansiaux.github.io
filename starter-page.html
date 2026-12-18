@@ -18,11 +18,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
@@ -50,7 +49,7 @@
           <li><a href="index.html">Accueil</a></li>
           <li><a href="about.html">À propos</a></li>
           <li><a href="resume.html">CV</a></li>
-          <li><a href="services.html">Compétences</a></li>
+          <li><a href="services.html">Portfolio</a></li>
           <li><a href="portfolio.html">Projets</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -85,6 +84,8 @@
       </nav>
     </div><!-- End Page Title -->
 
+    <h2 class="visually-hidden">Informations légales</h2>
+
     <!-- Starter Section Section -->
     <section id="starter-section" class="starter-section section">
 
@@ -113,10 +114,11 @@
           <li>Template : « Personal » de <a href="https://bootstrapmade.com/personal-free-resume-bootstrap-template/" target="_blank" rel="noopener">BootstrapMade</a>, utilisé selon sa <a href="https://bootstrapmade.com/license/" target="_blank" rel="noopener">licence</a>.</li>
           <li>Framework : <a href="https://getbootstrap.com/" target="_blank" rel="noopener">Bootstrap 5</a> (licence MIT).</li>
           <li>Icônes : <a href="https://icons.getbootstrap.com/" target="_blank" rel="noopener">Bootstrap Icons</a> (licence MIT).</li>
-          <li>Bibliothèques JavaScript : AOS, Swiper, GLightbox, Typed.js, PureCounter, Isotope, imagesLoaded et Waypoints, fournies avec le template.</li>
+          <li>Bibliothèques JavaScript : AOS, GLightbox, Typed.js, PureCounter et Waypoints, chargées depuis le CDN <a href="https://www.jsdelivr.com/" target="_blank" rel="noopener">jsDelivr</a>.</li>
           <li>Polices : Roboto, Poppins et Raleway, via <a href="https://fonts.google.com/" target="_blank" rel="noopener">Google Fonts</a>.</li>
-          <li>Image d'arrière-plan de la page d'accueil : fournie avec le template « Personal ».</li>
+          <li>Image d'arrière-plan de la page d'accueil : fond de l'image d'origine du template « Personal », conservé avec une photo personnelle par-dessus.</li>
           <li>Photo de profil : photo personnelle, prise par Bastien Lansiaux.</li>
+          <li>Captures des traces : réalisées par Bastien Lansiaux sous LTspice et Simulink (SAÉ 1.03) ; diapositive issue d'une présentation réalisée en équipe (SAÉ 1.01) ; carte mentale réalisée avec Xmind (SAÉ 1.05).</li>
           <li>Textes et contenus : Bastien Lansiaux.</li>
         </ul>
 
@@ -128,8 +130,8 @@
 
         <h3>Données personnelles</h3>
         <p>
-          Ce site ne contient aucun formulaire, ne collecte aucune donnée personnelle et n'utilise aucun cookie de suivi.
-          Les polices sont chargées depuis les serveurs de Google Fonts, et l'hébergeur GitHub peut conserver des journaux techniques (dont l'adresse IP des visiteurs), conformément à sa <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">politique de confidentialité</a>.
+          Ce site n'utilise aucun cookie de suivi. Le formulaire de la page Contact collecte votre nom, votre adresse e-mail et votre message : ces données me sont transmises par e-mail via le service <a href="https://formsubmit.co/" target="_blank" rel="noopener">FormSubmit</a> et servent uniquement à vous répondre. Elles ne sont ni conservées sur ce site, ni cédées à des tiers. Vous pouvez demander leur suppression en m'écrivant à <a href="mailto:bastienlansiaux@gmail.com">bastienlansiaux@gmail.com</a>.
+          Les polices et les bibliothèques sont chargées depuis les serveurs de Google Fonts et de jsDelivr, et l'hébergeur GitHub peut conserver des journaux techniques (dont l'adresse IP des visiteurs), conformément à sa <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">politique de confidentialité</a>.
         </p>
 
       </div>
@@ -170,16 +172,12 @@
   <div id="preloader"></div>
 
   <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@3.0.0/dist/typed.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@srexi/purecounterjs@1.5.0/dist/purecounter_vanilla.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/waypoints@4.0.1/lib/noframework.waypoints.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/js/glightbox.min.js"></script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>

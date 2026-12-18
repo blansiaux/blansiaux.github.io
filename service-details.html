@@ -18,11 +18,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
@@ -50,7 +49,7 @@
           <li><a href="index.html">Accueil</a></li>
           <li><a href="about.html">À propos</a></li>
           <li><a href="resume.html">CV</a></li>
-          <li><a href="services.html" class="active">Compétences</a></li>
+          <li><a href="services.html" class="active">Portfolio</a></li>
           <li><a href="portfolio.html">Projets</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -79,12 +78,14 @@
           <ol>
             <li>bastien_lansiaux</li>
             <li><a href="index.html">home</a></li>
-            <li><a href="services.html">competences</a></li>
+            <li><a href="services.html">portfolio</a></li>
             <li class="current">traces</li>
           </ol>
         </div>
       </nav>
     </div><!-- End Page Title -->
+
+    <h2 class="visually-hidden">Traces par compétence</h2>
 
     <!-- Service Details Section -->
     <section id="service-details" class="service-details section">
@@ -100,7 +101,7 @@
               <a href="#programmer">Programmer</a>
             </div>
 
-            <h4>Qu'est-ce qu'une trace ?</h4>
+            <h3 class="h4">Qu'est-ce qu'une trace ?</h3>
             <p>Une trace est une production réalisée pendant une SAÉ (extrait de configuration, capture d'écran commentée, schéma, compte rendu) qui montre qu'un apprentissage critique a été acquis.</p>
           </div>
 
@@ -109,70 +110,137 @@
             <div id="administrer" class="trace-block">
             <h3>Administrer les réseaux et l'Internet</h3>
             <h4>SAÉ 1.01 - Se sensibiliser à l'hygiène informatique et à la cybersécurité</h4>
-            <p>[À COMPLÉTER] : décris en deux ou trois phrases ce que tu as réalisé pendant cette SAÉ.</p>
-            <pre class="trace-code"><code>[À COMPLÉTER] : extrait de configuration, commande ou capture commentée</code></pre>
-            <p class="trace-caption">[À COMPLÉTER] : explique ce que montre cette trace.</p>
+            <p>En équipe de trois, nous avons préparé et présenté un exposé sur NotPetya, le logiciel malveillant qui a paralysé de nombreuses entreprises en 2017 (Maersk, Merck, FedEx, Saint-Gobain...). Il se fait passer pour le rançongiciel Petya apparu en 2016, mais il se propage grâce à la faille EternalBlue et rend les données irrécupérables : c'est un destructeur de données déguisé en rançongiciel. L'exposé se termine par les mesures de prévention à adopter en entreprise.</p>
+            <pre class="trace-code"><code>POST (BIOS)
+    ↓
+MBR modifié par NotPetya
+    ↓
+Code malveillant exécuté
+    ↓
+Chiffrement / destruction des données
+    ↓
+Windows ne démarre plus correctement</code></pre>
+            <p class="trace-caption">Chaîne de démarrage détournée par NotPetya, présentée dans notre exposé : en modifiant le MBR, lu juste après le POST du BIOS, le malware s'exécute avant Windows.</p>
+            <figure class="trace-figure">
+              <a href="assets/img/traces/sae101-notpetya-prevention.webp" class="glightbox" data-gallery="traces"><img src="assets/img/traces/sae101-notpetya-prevention.webp" class="img-fluid" alt="Diapositive sur la prévention contre NotPetya" width="1000" height="563" loading="lazy"></a>
+              <figcaption class="trace-caption">Diapositive de synthèse : quatre couches de protection (mises à jour, sensibilisation, sauvegardes, contrôle des accès).</figcaption>
+            </figure>
             <p><strong>Apprentissages critiques :</strong></p>
-            <ul>
-              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC11.04</span>Maîtriser les rôles et les principes fondamentaux des systèmes d'exploitation afin d'interagir avec ceux-ci pour la configuration et l'administration des réseaux et services fournis</span></li>
-              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC11.06</span>Installer un poste client, expliquer la procédure mise en place</span></li>
-            </ul>
-            <h4>SAÉ 1.02 - S'initier aux réseaux informatiques</h4>
-            <p>[À COMPLÉTER] : décris en deux ou trois phrases ce que tu as réalisé pendant cette SAÉ.</p>
-            <pre class="trace-code"><code>[À COMPLÉTER] : extrait de la configuration d'un switch ou d'un routeur, plan d'adressage IP</code></pre>
-            <p class="trace-caption">[À COMPLÉTER] : explique ce que montre cette trace.</p>
-            <p><strong>Apprentissages critiques :</strong></p>
-            <ul>
-              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC11.02</span>Comprendre l'architecture et les fondements des systèmes numériques, les principes du codage de l'information, des communications et de l'Internet</span></li>
-              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC11.03</span>Configurer les fonctions de base du réseau local</span></li>
-              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC11.05</span>Identifier les dysfonctionnements du réseau local et savoir les signaler</span></li>
+            <ul class="ac-list">
+              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC11.02</span>Comprendre l'architecture et les fondements des systèmes numériques, les principes du codage de l'information, des communications et de l'Internet.<br><em class="ac-proof">Fonctionnement du démarrage d'un ordinateur (BIOS, POST, MBR) et propagation d'un malware sur un réseau.</em></span></li>
+              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC11.04</span>Maîtriser les rôles et les principes fondamentaux des systèmes d'exploitation afin d'interagir avec ceux-ci pour la configuration et l'administration des réseaux et services fournis.<br><em class="ac-proof">Rôle du système d'exploitation et de ses correctifs de sécurité face à la faille EternalBlue.</em></span></li>
+              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC11.05</span>Identifier les dysfonctionnements du réseau local et savoir les signaler.<br><em class="ac-proof">Symptômes d'une infection (poste qui ne démarre plus, message de rançon) et conduite à tenir pour la signaler.</em></span></li>
             </ul>
             </div>
 
             <div id="connecter" class="trace-block">
             <h3>Connecter les entreprises et les usagers</h3>
             <h4>SAÉ 1.03 - Découvrir un dispositif de transmission</h4>
-            <p>[À COMPLÉTER] : décris en deux ou trois phrases ce que tu as réalisé pendant cette SAÉ.</p>
-            <pre class="trace-code"><code>[À COMPLÉTER] : relevé de mesures, capture d'oscilloscope commentée ou schéma de la chaîne de transmission</code></pre>
-            <p class="trace-caption">[À COMPLÉTER] : explique ce que montre cette trace.</p>
+            <p>Au fil de six séances, j'ai modélisé et simulé des supports de transmission en cuivre avec LTspice et Simulink : un circuit RC, un câble Ethernet, puis un câble coaxial, jusqu'à l'étude d'un cas client.</p>
+            <h5>Trace 1 : caractériser un câble Ethernet</h5>
+            <figure class="trace-figure">
+              <a href="assets/img/traces/sae103-schema-cable-ethernet.webp" class="glightbox" data-gallery="traces"><img src="assets/img/traces/sae103-schema-cable-ethernet.webp" class="img-fluid" alt="Schéma LTspice d'un câble Ethernet de 10 mètres" width="700" height="494" loading="lazy"></a>
+              <figcaption class="trace-caption">Modèle LTspice d'un câble Ethernet de 10 m : résistance et inductance en série, capacité vers la masse.</figcaption>
+            </figure>
+            <figure class="trace-figure">
+              <a href="assets/img/traces/sae103-reponse-frequence-ethernet.webp" class="glightbox" data-gallery="traces"><img src="assets/img/traces/sae103-reponse-frequence-ethernet.webp" class="img-fluid" alt="Réponse en fréquence du câble Ethernet de 10 mètres" width="1000" height="225" loading="lazy"></a>
+              <figcaption class="trace-caption">Analyse fréquentielle de 100 Hz à 100 MHz : le câble se comporte comme un filtre passe-bas, avec une bande passante d'environ 4,95 MHz à -3 dB.</figcaption>
+            </figure>
+            <pre class="trace-code"><code>Vitesse de propagation donnée : 535 ns pour 100 m
+v = 100 / 535×10⁻⁹ ≈ 1,87×10⁸ m/s
+v / c = 1,87×10⁸ / 3×10⁸ ≈ 0,62  → 62 % de la vitesse de la lumière
+
+Câble de 10 m  : R = 1,76 Ω   L = 5 µH    C = 500 pF
+Câble de 1 m   : R = 0,176 Ω  L = 500 nH  C = 50 pF
+Câble de 100 m : R = 17,6 Ω   L = 50 µH   C = 5 nF</code></pre>
+            <p class="trace-caption">Calculs des séances 2 et 3. Quand la longueur est multipliée par 10, la bande passante est divisée par 10 : c'est pourquoi un segment Ethernet en cuivre est limité à 100 m.</p>
+            <h5>Trace 2 : répondre à un client (câble coaxial 75 Ω)</h5>
+            <pre class="trace-code"><code>Données du client : r = 61 Ω/km, c = 52,8 pF/m, Zc = 75 Ω, vélocité 78 %
+
+v = 0,78 × 3×10⁸ ≈ 2,34×10⁸ m/s
+l = Zc / v ≈ 320 nH/m        c = 1 / (Zc × v) ≈ 57 pF/m
+
+                 5 m        20 m
+R = r × ℓ        0,3 Ω      1,2 Ω
+L = l × ℓ        1,6 µH     6,4 µH
+C = c × ℓ        285 pF     1,14 nF
+Délai t = ℓ / v  21 ns      85 ns
+Bande passante   ≈ 4 MHz    ≈ 1 MHz</code></pre>
+            <p class="trace-caption">Paramètres calculés à partir des données du client, pour les deux longueurs demandées.</p>
+            <figure class="trace-figure">
+              <a href="assets/img/traces/sae103-schema-cable-coaxial.webp" class="glightbox" data-gallery="traces"><img src="assets/img/traces/sae103-schema-cable-coaxial.webp" class="img-fluid" alt="Schéma LTspice du câble coaxial pour 5 et 20 mètres" width="800" height="425" loading="lazy"></a>
+              <figcaption class="trace-caption">Schéma équivalent du câble coaxial pour 5 m et 20 m.</figcaption>
+            </figure>
+            <figure class="trace-figure">
+              <a href="assets/img/traces/sae103-impulsion-cable-coaxial.webp" class="glightbox" data-gallery="traces"><img src="assets/img/traces/sae103-impulsion-cable-coaxial.webp" class="img-fluid" alt="Simulation Simulink d'une impulsion dans le câble coaxial de 20 mètres" width="1000" height="430" loading="lazy"></a>
+              <figcaption class="trace-caption">Simulation Simulink : l'impulsion ressort du câble de 20 m après environ 85 ns, sans être déformée.</figcaption>
+            </figure>
+            <p>Conclusion transmise au client : le câble peut être utilisé sur les deux longueurs, mais le câble de 5 m est préférable (bande passante plus large, retard plus faible). Dans les deux cas, il doit être raccordé à des équipements 75 Ω.</p>
             <p><strong>Apprentissages critiques :</strong></p>
-            <ul>
-              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC12.01</span>Mesurer, analyser et commenter les signaux</span></li>
-              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC12.02</span>Caractériser des systèmes de transmissions élémentaires et découvrir la modélisation mathématique de leur fonctionnement</span></li>
-              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC12.03</span>Déployer des supports de transmission</span></li>
+            <ul class="ac-list">
+              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC12.01</span>Mesurer, analyser et commenter les signaux.<br><em class="ac-proof">Mesure de la bande passante, du délai de propagation et de l'atténuation (0,54 dB pour 1 m) sur les simulations, puis analyse des courbes.</em></span></li>
+              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC12.03</span>Déployer des supports de transmission.<br><em class="ac-proof">Choix de la longueur et du type de câble selon la bande passante, respect de la limite de 100 m en Ethernet et adaptation d'impédance à 75 Ω.</em></span></li>
+              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC12.05</span>Communiquer avec un tiers (client, collaborateur...) et adapter son discours et sa langue à son interlocuteur.<br><em class="ac-proof">Réponse argumentée au client, avec une conclusion claire pour un interlocuteur non spécialiste.</em></span></li>
             </ul>
             </div>
 
             <div id="programmer" class="trace-block">
             <h3>Créer des outils et applications informatiques pour les R&amp;T</h3>
             <h4>SAÉ 1.04 - Se présenter sur Internet</h4>
-            <p>Ce site est lui-même la trace de cette SAÉ : j'ai adapté le template Bootstrap « Personal » (traduction, menu, pages CV, compétences et mentions légales) puis je l'ai publié sur GitHub Pages. Tous les liens internes utilisent des chemins relatifs.</p>
+            <p>Ce site est lui-même la trace de cette SAÉ : j'ai adapté le template Bootstrap « Personal » (traduction, menu, CV, portfolio et mentions légales), chargé ses bibliothèques depuis un CDN, puis je l'ai publié sur GitHub Pages. Tous les liens internes utilisent des chemins relatifs.</p>
             <pre class="trace-code"><code>&lt;nav id="navmenu" class="navmenu"&gt;
   &lt;ul&gt;
     &lt;li&gt;&lt;a href="index.html"&gt;Accueil&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="about.html"&gt;À propos&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="resume.html"&gt;CV&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="services.html" class="active"&gt;Compétences&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="services.html" class="active"&gt;Portfolio&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="portfolio.html"&gt;Projets&lt;/a&gt;&lt;/li&gt;
     &lt;li&gt;&lt;a href="contact.html"&gt;Contact&lt;/a&gt;&lt;/li&gt;
   &lt;/ul&gt;
 &lt;/nav&gt;</code></pre>
             <p class="trace-caption">Extrait du menu commun à toutes les pages. <a href="portfolio-details.html">Voir le détail de cette trace</a>.</p>
             <p><strong>Apprentissages critiques :</strong></p>
-            <ul>
-              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC13.01</span>Utiliser un système informatique et ses outils</span></li>
-              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC13.04</span>Connaître l'architecture et les technologies d'un site Web</span></li>
-              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC13.06</span>S'intégrer dans un environnement propice au développement et au travail collaboratif</span></li>
+            <ul class="ac-list">
+              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC13.01</span>Utiliser un système informatique et ses outils.<br><em class="ac-proof">Utilisation d'un éditeur de code, du terminal et de Git pour versionner et publier le site sur GitHub Pages.</em></span></li>
+              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC13.04</span>Connaître l'architecture et les technologies d'un site Web.<br><em class="ac-proof">Structure HTML des pages, mise en forme CSS, framework Bootstrap et bibliothèques JavaScript chargées depuis un CDN.</em></span></li>
             </ul>
             <h4>SAÉ 1.05 - Traiter des données</h4>
-            <p>J'ai automatisé en Python le traitement des données ouvertes « Demandes de valeurs foncières » (DVF) publiées sur data.gouv.fr, afin de calculer le prix médian des biens par commune, par quartier et par type de bien.</p>
-            <pre class="trace-code"><code>[À COMPLÉTER] : extrait de ton script Python ou capture du résultat obtenu</code></pre>
-            <p class="trace-caption">[À COMPLÉTER] : explique ce que montre cette trace.</p>
+            <p>Problématique : comment le prix médian au m² des ventes de maisons et d'appartements varie-t-il entre les communes du Pas-de-Calais ? J'ai écrit en Python, avec la seule bibliothèque standard, une chaîne de traitement complète des Demandes de valeurs foncières (DVF) : téléchargement de l'archive sur data.gouv.fr, filtrage des ventes du département 62, suppression des doublons, calcul du prix médian au m² par commune et par type de bien, export en JSON, puis affichage d'un graphique en barres groupées sur une page web.</p>
+            <figure class="trace-figure">
+              <a href="assets/img/traces/sae105-carte-mentale.webp" class="glightbox" data-gallery="traces"><img src="assets/img/traces/sae105-carte-mentale.webp" class="img-fluid" alt="Carte mentale du projet d'analyse des ventes immobilières" width="1250" height="300" loading="lazy"></a>
+              <figcaption class="trace-caption">Carte mentale du projet réalisée avec Xmind : données, traitement, visualisation et livrables.</figcaption>
+            </figure>
+            <pre class="trace-code"><code>def regrouper_prix_m2(ventes):
+    prix_m2_par_groupe = {}
+    for biens in ventes.values():
+        if len(biens) != 1:
+            continue
+        commune, type_bien, prix, surface = biens[0]
+        if type_bien in TYPES_ETUDIES:
+            if prix &lt;= 0:
+                continue
+            if surface &lt;= 0:
+                continue
+            ajouter(prix_m2_par_groupe, (commune, type_bien), prix / surface)
+    return prix_m2_par_groupe
+
+
+def mediane(nombres):
+    nombres = sorted(nombres)
+    milieu = len(nombres) // 2
+    if len(nombres) % 2 == 1:
+        return nombres[milieu]
+    return (nombres[milieu - 1] + nombres[milieu]) / 2</code></pre>
+            <p class="trace-caption">Extrait de traitement_donnees.py : seules les ventes portant sur un seul bien sont gardées, car le prix d'une vente groupée ne peut pas être réparti entre plusieurs biens. Le prix au m² de chaque vente est ensuite regroupé par commune et par type de bien, puis résumé par sa médiane, moins sensible aux ventes exceptionnelles que la moyenne.</p>
+            <p>Les résultats des dix communes qui comptent le plus de ventes sont exportés dans un fichier JSON, lu par une page web qui génère le graphique avec QuickChart. J'ai retenu des barres groupées (une commune, deux barres : maison et appartement), plus adaptées qu'une courbe ou un camembert pour comparer des prix entre catégories. Le projet est versionné sur le GitLab de l'université et documenté dans un README.</p>
             <p><strong>Apprentissages critiques :</strong></p>
-            <ul>
-              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC13.02</span>Lire, exécuter, corriger et modifier un programme</span></li>
-              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC13.03</span>Traduire un algorithme, dans un langage et pour un environnement donné</span></li>
-              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC13.05</span>Choisir les mécanismes de gestion de données adaptés au développement de l'outil et argumenter ses choix</span></li>
+            <ul class="ac-list">
+              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC13.01</span>Utiliser un système informatique et ses outils.<br><em class="ac-proof">Utilisation du terminal, de Git et du serveur web local de Python pour exécuter et tester le projet.</em></span></li>
+              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC13.02</span>Lire, exécuter, corriger et modifier un programme.<br><em class="ac-proof">Lecture et correction du script au fil des tests, avec une vérification de l'en-tête du fichier pour détecter un changement de format.</em></span></li>
+              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC13.03</span>Traduire un algorithme, dans un langage et pour un environnement donné.<br><em class="ac-proof">Traduction en Python du filtrage, du dédoublonnage et du calcul de la médiane.</em></span></li>
+              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC13.04</span>Connaître l'architecture et les technologies d'un site Web.<br><em class="ac-proof">Page web qui charge le fichier JSON et affiche le graphique généré par QuickChart.</em></span></li>
+              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC13.05</span>Choisir les mécanismes de gestion de données adaptés au développement de l'outil et argumenter ses choix.<br><em class="ac-proof">Choix des structures de données : dictionnaires indexés par commune et type de bien, ensemble pour écarter les doublons, format JSON pour transmettre les résultats à la page web.</em></span></li>
+              <li><i class="bi bi-check-circle"></i> <span><span class="ac-code">AC13.06</span>S'intégrer dans un environnement propice au développement et au travail collaboratif.<br><em class="ac-proof">Dépôt Git sur le GitLab de l'université, commits réguliers et README qui explique comment lancer le projet.</em></span></li>
             </ul>
             </div>
 
@@ -218,16 +286,12 @@
   <div id="preloader"></div>
 
   <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@3.0.0/dist/typed.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@srexi/purecounterjs@1.5.0/dist/purecounter_vanilla.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/waypoints@4.0.1/lib/noframework.waypoints.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/js/glightbox.min.js"></script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
